@@ -46,6 +46,15 @@
       buttonText: 'Start',
       buttonBg: 'from-purple-700 to-purple-600 hover:from-purple-600 hover:to-purple-500 shadow-[0_4px_14px_rgba(126,34,206,0.4)]'
     },
+    {
+      id: 'number_detectives',
+      emoji: '🕵️',
+      title: 'Number Detectives',
+      desc: 'Grade 2 One Number, Four Ways',
+      type: 'detective',
+      buttonText: 'Start',
+      buttonBg: 'from-teal-700 to-teal-600 hover:from-teal-600 hover:to-teal-500 shadow-[0_4px_14px_rgba(13,148,136,0.4)]'
+    },
   ]
 </script>
 
@@ -115,6 +124,11 @@
             <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full">🔷 H</span>
             <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">🟩 T</span>
             <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full">🟨 O</span>
+          </div>
+          <div v-if="g.type === 'detective'" class="flex items-center justify-center gap-2 mb-6 bg-slate-50 py-3 px-4 rounded-2xl border border-slate-100 text-sm font-bold">
+            <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full">🧊 Blocks</span>
+            <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full">🔢 123</span>
+            <span class="bg-yellow-100 text-yellow-700 px-3 py-1 rounded-full">🔤 Words</span>
           </div>
         </div>
 

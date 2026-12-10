@@ -6,10 +6,11 @@
   import SumBattle from './SumBattle.vue'
   import TenQuest from './TenQuest.vue'
   import PlaceValue from './PlaceValue.vue'
+  import NumberDetectives from './NumberDetectives.vue'
 
   // ponytail: History API routing, swap for vue-router if you need params/nesting
-  const games = { mystery_doubles: Doubles, road_to_20: RoadTo20,   sum_battle: SumBattle, ten_quest: TenQuest, place_value: PlaceValue }
-    const titles = { mystery_doubles: 'Mystery Doubles', road_to_20: 'The Road to 20', sum_battle: 'Sum Battle', ten_quest: 'Ten Quest', place_value: 'Place Value Adventure' }
+  const games = { mystery_doubles: Doubles, road_to_20: RoadTo20,   sum_battle: SumBattle, ten_quest: TenQuest, place_value: PlaceValue, number_detectives: NumberDetectives }
+    const titles = { mystery_doubles: 'Mystery Doubles', road_to_20: 'The Road to 20', sum_battle: 'Sum Battle', ten_quest: 'Ten Quest', place_value: 'Place Value Adventure', number_detectives: 'Number Detectives' }
   const hash = ref(location.pathname.slice(1))
   addEventListener('popstate', () => (hash.value = location.pathname.slice(1)))
   // client-side navigation for same-origin links, no page reload
